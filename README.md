@@ -14,3 +14,14 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+### About
+I am Nathaivel an enthusiast and programmer trying to learn new technologies and building software that matter
+
+#### Area of Interest
+- Web dev
+- Backend dev
+- Game dev
+- Linux and BSD
+- Networking
+- Automation
